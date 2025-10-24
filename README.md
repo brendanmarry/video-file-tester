@@ -1,14 +1,17 @@
-# 🎬 Video File Tester
+# 🎬 Video File Tester with EdgeVitals
 
-A modern, responsive web application for testing and analyzing video files. Upload multiple video files and get detailed information about their properties including duration, resolution, file size, and more.
+A modern, responsive web application for testing video files and analyzing them for vital signs using the EdgeVitals CLI. Upload video files and get comprehensive vital signs analysis including heart rate, respiratory rate, oxygen saturation, and blood pressure detection.
 
 ## ✨ Features
 
 - **Drag & Drop Upload**: Simply drag video files onto the upload area or click to browse
 - **Multiple Format Support**: Supports MP4, AVI, MOV, WebM, and other video formats
-- **Video Preview**: Watch your videos directly in the browser
-- **Detailed Information**: View file size, duration, resolution, type, and modification date
-- **Export Data**: Download video information as JSON for further analysis
+- **EdgeVitals Integration**: Automatic vital signs analysis using EdgeVitals CLI
+- **Real-time Processing**: Live progress updates during video analysis
+- **Vital Signs Detection**: Heart rate, respiratory rate, oxygen saturation, and blood pressure
+- **Video Preview**: Watch original and processed videos with vital signs overlay
+- **Detailed Analytics**: Comprehensive analysis results with quality indicators
+- **Export Results**: Download analysis results as JSON for further processing
 - **Responsive Design**: Works perfectly on desktop, tablet, and mobile devices
 - **Modern UI**: Beautiful gradient design with smooth animations
 
@@ -16,14 +19,16 @@ A modern, responsive web application for testing and analyzing video files. Uplo
 
 ### Prerequisites
 
+- **Node.js** (version 14 or higher)
+- **EdgeVitals CLI** installed and accessible in your PATH
+- **FFmpeg** for video processing
 - A modern web browser (Chrome, Firefox, Safari, Edge)
-- No additional software installation required
 
 ### Installation
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/video-file-tester.git
+   git clone https://github.com/brendanmarry/video-file-tester.git
    ```
 
 2. Navigate to the project directory:
@@ -31,35 +36,34 @@ A modern, responsive web application for testing and analyzing video files. Uplo
    cd video-file-tester
    ```
 
-3. Open `index.html` in your web browser:
-   - Double-click the file, or
-   - Right-click and select "Open with" → your preferred browser, or
-   - Use a local server for better performance
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-### Using a Local Server (Recommended)
+4. Install FFmpeg (if not already installed):
+   ```bash
+   # macOS
+   brew install ffmpeg
+   
+   # Ubuntu/Debian
+   sudo apt update && sudo apt install ffmpeg
+   
+   # Windows
+   # Download from https://ffmpeg.org/download.html
+   ```
 
-For the best experience, serve the files using a local server:
+5. Configure EdgeVitals CLI:
+   - Copy `config.env.example` to `.env`
+   - Update the `EDGEVITALS_CLI_PATH` to point to your EdgeVitals executable
+   - Adjust other settings as needed
 
-**Using Python:**
-```bash
-# Python 3
-python -m http.server 8000
+6. Start the server:
+   ```bash
+   npm start
+   ```
 
-# Python 2
-python -m SimpleHTTPServer 8000
-```
-
-**Using Node.js:**
-```bash
-npx http-server
-```
-
-**Using PHP:**
-```bash
-php -S localhost:8000
-```
-
-Then open `http://localhost:8000` in your browser.
+7. Open your browser and go to `http://localhost:3001`
 
 ## 📖 How to Use
 

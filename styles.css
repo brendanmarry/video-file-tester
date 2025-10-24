@@ -42,6 +42,13 @@ header p {
     margin-bottom: 40px;
 }
 
+.processing-note {
+    font-size: 0.9rem;
+    opacity: 0.8;
+    margin-top: 10px;
+    font-style: italic;
+}
+
 .upload-area {
     border: 3px dashed #fff;
     border-radius: 15px;
@@ -77,6 +84,161 @@ header p {
 
 .upload-content p {
     opacity: 0.8;
+}
+
+/* Processing jobs */
+.processing-jobs {
+    margin-bottom: 40px;
+}
+
+.processing-job {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-left: 5px solid #3498db;
+}
+
+.processing-job.completed {
+    border-left-color: #27ae60;
+}
+
+.processing-job.error {
+    border-left-color: #e74c3c;
+}
+
+.job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.job-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.job-status {
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.job-status.uploaded {
+    background: #e3f2fd;
+    color: #1976d2;
+}
+
+.job-status.processing {
+    background: #fff3e0;
+    color: #f57c00;
+}
+
+.job-status.completed {
+    background: #e8f5e8;
+    color: #2e7d32;
+}
+
+.job-status.error {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #f0f0f0;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #3498db, #2ecc71);
+    transition: width 0.3s ease;
+    border-radius: 4px;
+}
+
+.job-details {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+.job-details div {
+    margin-bottom: 5px;
+}
+
+.vital-signs-results {
+    margin-top: 15px;
+    padding: 15px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border: 1px solid #e9ecef;
+}
+
+.vital-signs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.vital-sign-item {
+    text-align: center;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.vital-sign-value {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.vital-sign-label {
+    font-size: 0.8rem;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.quality-indicator {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.quality-excellent {
+    background: #d4edda;
+    color: #155724;
+}
+
+.quality-good {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.quality-fair {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.quality-poor {
+    background: #f8d7da;
+    color: #721c24;
 }
 
 /* Video list */

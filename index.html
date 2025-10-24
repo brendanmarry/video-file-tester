@@ -3,14 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Video File Tester</title>
+    <title>Video File Tester with EdgeVitals</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="/socket.io/socket.io.js"></script>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>🎬 Video File Tester</h1>
-            <p>Upload and test your video files with ease</p>
+            <h1>🎬 Video File Tester with EdgeVitals</h1>
+            <p>Upload videos for vital signs analysis using EdgeVitals CLI</p>
         </header>
 
         <main>
@@ -20,9 +21,14 @@
                         <div class="upload-icon">📁</div>
                         <h3>Drop video files here or click to browse</h3>
                         <p>Supports MP4, AVI, MOV, WebM, and more</p>
+                        <p class="processing-note">Videos will be processed for vital signs detection</p>
                         <input type="file" id="fileInput" multiple accept="video/*" hidden>
                     </div>
                 </div>
+            </div>
+
+            <div class="processing-jobs" id="processingJobs">
+                <!-- Processing jobs will be added here dynamically -->
             </div>
 
             <div class="video-list" id="videoList">
@@ -31,12 +37,12 @@
 
             <div class="controls">
                 <button id="clearAll" class="btn btn-secondary">Clear All</button>
-                <button id="downloadInfo" class="btn btn-primary">Download Info</button>
+                <button id="downloadInfo" class="btn btn-primary">Download Results</button>
             </div>
         </main>
 
         <footer>
-            <p>Built with ❤️ using HTML5, CSS3, and JavaScript</p>
+            <p>Built with ❤️ using HTML5, CSS3, JavaScript, and EdgeVitals CLI</p>
         </footer>
     </div>
 
